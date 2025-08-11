@@ -1,0 +1,2 @@
+    git remote add origin <your_repository_url>
+    git push -f origin master # or your main branch name
